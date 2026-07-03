@@ -1,0 +1,24 @@
+fileFormatVersion: 2
+guid: 2d9d91897e4658046b4dcce8ff5c6e39
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: DCC - Dreamer
+  fontNames:
+  - DCC - Dreamer
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 23cebfb0bd77a5d46a265903e905c9d1, type: 3}
+  - {fileID: 12800000, guid: c874f866ca1f446dc8fee9e9dd3815a9, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

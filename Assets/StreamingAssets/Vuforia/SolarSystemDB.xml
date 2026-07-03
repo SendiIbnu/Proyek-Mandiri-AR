@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="marker-bumi" size="20.000000 13.333333" />
+    <ImageTarget name="gambartatasurya" size="20.000000 11.188406" />
+  </Tracking>
+</QCARConfig>
